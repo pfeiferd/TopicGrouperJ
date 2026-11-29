@@ -372,9 +372,13 @@ words with fewer than 30 occurrences removed: 2069 words, 6993 training and 776 
 
 The senses are better than plain TG at 5 and 10 topics, equal at 20 and 1 to 3% worse from 50 topics on. The split words are specific content words,
 not function words. In real text most words have a single sense, so homonyms matter less than in the synthetic corpora, and the LDA comparison is
-the one of the paper. The numbers of this section were measured before a review of the library fixed the topic-word estimate of LDA, the Dirichlet
+the one of the paper. The numbers of this table were measured before a review of the library fixed the topic-word estimate of LDA, the Dirichlet
 sampler of the corpus generator and the averaging perplexity estimator; the `eval` module re-measures them (experiment `perplexity`,
-`results/perplexity-reuters.csv` with the methods of the ECIR 2019 series, 20 particles).
+`results/perplexity-reuters.csv` with the methods of the ECIR 2019 series, 20 particles), Figure 8.
+
+![Figure 8](figs/perplexity-reuters.svg)
+
+*Figure 8: Hold-out perplexity on Reuters-21578 over the number of topics (`figs/perplexity-reuters.svg`).*
 
 ### 6.7 Implementation map
 
@@ -422,7 +426,8 @@ does not.
 All figures are SVG files drawn by the `eval` module into `results/figs/` (`eval/scripts/run-evaluation.sh` runs the experiments,
 `eval/scripts/draw-figures.sh` redraws the charts from the CSV files). Copying `results/figs/` to `doc/figs/` updates the figures of this
 document and of [`feature-reduction.md`](feature-reduction.md); the figures of a `--quick` run are only smoke tests. The LDA numbers differ
-slightly from the papers because the library's averaging perplexity estimator was corrected and LDA runs fewer iterations.
+slightly from the papers because the library's averaging perplexity estimator was corrected and LDA runs fewer iterations. Figures already
+shown in the text are referred to by their number instead of being repeated.
 
 ### A.1 Topic Grouper (ECIR 2019 and the extended version)
 
@@ -430,20 +435,21 @@ Synthetic corpus, 4 topics:
 
 | Figure | Content |
 |---|---|
-| ![](figs/twc-alpha-error.svg) | `twc-alpha-error.svg`: error rate over the prior $\alpha_1$ |
-| ![](figs/twc-alpha-perplexity.svg) | `twc-alpha-perplexity.svg`: perplexity over the prior $\alpha_1$ |
-| ![](figs/twc-docs-error.svg) | `twc-docs-error.svg`: error rate over the number of documents |
-| ![](figs/twc-docs-perplexity.svg) | `twc-docs-perplexity.svg`: perplexity over the number of documents |
+| Figure 3a | `twc-alpha-error.svg`: error rate over the prior $\alpha_1$ |
+| Figure 3b | `twc-alpha-perplexity.svg`: perplexity over the prior $\alpha_1$ |
+| Figure 4a | `twc-docs-error.svg`: error rate over the number of documents |
+| Figure 4b | `twc-docs-perplexity.svg`: perplexity over the number of documents |
 
 Hold-out perplexity over the number of topics:
 
 | Figure | Content |
 |---|---|
 | ![](figs/perplexity-twc.svg) | `perplexity-twc.svg`: synthetic corpus |
-| ![](figs/perplexity-nips.svg) | `perplexity-nips.svg`: NIPS |
+| Figure 5a | `perplexity-nips.svg`: NIPS |
+| Figure 8 | `perplexity-reuters.svg`: Reuters-21578 (Section 6.6, with `tg-sense`) |
 | ![](figs/perplexity-ap-extract.svg) | `perplexity-ap-extract.svg`: AP extract (2246 articles) |
 | ![](figs/perplexity-ap-full.svg) | `perplexity-ap-full.svg`: TREC AP |
-| ![](figs/perplexity-online-retail.svg) | `perplexity-online-retail.svg`: Online Retail |
+| Figure 5b | `perplexity-online-retail.svg`: Online Retail |
 | ![](figs/perplexity-tafeng.svg) | `perplexity-tafeng.svg`: Ta-Feng grocery |
 | ![](figs/perplexity-us-supermarket.svg) | `perplexity-us-supermarket.svg`: US supermarket |
 
@@ -452,7 +458,7 @@ Run time over the number of documents (`ehac`, `lowmem`: single threaded; `-mt`:
 | Figure | Content |
 |---|---|
 | ![](figs/performance-twc.svg) | `performance-twc.svg`: synthetic corpus |
-| ![](figs/performance-ap-extract.svg) | `performance-ap-extract.svg`: AP extract |
+| Figure 2 | `performance-ap-extract.svg`: AP extract |
 | ![](figs/performance-reuters.svg) | `performance-reuters.svg`: Reuters-21578 |
 | ![](figs/performance-20ng.svg) | `performance-20ng.svg`: 20 Newsgroups |
 
@@ -460,8 +466,8 @@ Run time over the number of documents (`ehac`, `lowmem`: single threaded; `-mt`:
 
 | Figure | Content |
 |---|---|
-| ![](figs/homonyms-error.svg) | `homonyms-error.svg`: error rate over the number of homonyms |
-| ![](figs/homonyms-perplexity.svg) | `homonyms-perplexity.svg`: perplexity over the number of homonyms |
+| Figure 7a | `homonyms-error.svg`: error rate over the number of homonyms |
+| Figure 7b | `homonyms-perplexity.svg`: perplexity over the number of homonyms |
 
 ### A.3 Hierarchies
 
@@ -473,8 +479,8 @@ JSON files `results/<corpus>.json.gz` for the browser, and `results/reuters-sens
 | ![](figs/hierarchy-twc.svg) | `hierarchy-twc.svg`: synthetic corpus |
 | ![](figs/hierarchy-ap-extract.svg) | `hierarchy-ap-extract.svg`: AP extract |
 | ![](figs/hierarchy-ap-full.svg) | `hierarchy-ap-full.svg`: TREC AP |
-| ![](figs/hierarchy-reuters.svg) | `hierarchy-reuters.svg`: Reuters-21578 |
-| ![](figs/hierarchy-reuters-sense.svg) | `hierarchy-reuters-sense.svg`: Reuters-21578 with word senses (words occurring at least 5 times) |
+| Figure 1 | `hierarchy-reuters.svg`: Reuters-21578 |
+| Figure 6 | `hierarchy-reuters-sense.svg`: Reuters-21578 with word senses (words occurring at least 5 times) |
 | ![](figs/hierarchy-nips.svg) | `hierarchy-nips.svg`: NIPS |
 | ![](figs/hierarchy-nytimes.svg) | `hierarchy-nytimes.svg`: New York Times (10,000 articles, words occurring at least 100 times) |
 | ![](figs/hierarchy-online-retail.svg) | `hierarchy-online-retail.svg`: Online Retail |

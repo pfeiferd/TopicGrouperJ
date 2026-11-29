@@ -1,0 +1,278 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="666" height="1588" viewBox="0 0 666 1588">
+<rect x="2" y="4" width="464" height="20" fill="#ffffff"/>
+<text x="4" y="18" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(1) network, model, learn, function, input [1932156, 8948 words, c=0.052]</text>
+<line x1="9" y1="34" x2="19" y2="34" stroke="#000000" stroke-width="1.25"/>
+<rect x="22" y="24" width="464" height="20" fill="#ffffff"/>
+<text x="24" y="38" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(2) network, model, learn, function, input [1704843, 7470 words, c=0.033]</text>
+<line x1="29" y1="54" x2="39" y2="54" stroke="#000000" stroke-width="1.25"/>
+<rect x="42" y="44" width="464" height="20" fill="#ffffff"/>
+<text x="44" y="58" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(3) network, model, learn, function, input [1549846, 6334 words, c=0.029]</text>
+<line x1="49" y1="74" x2="59" y2="74" stroke="#000000" stroke-width="1.25"/>
+<rect x="62" y="64" width="443" height="20" fill="#ffffff"/>
+<text x="64" y="78" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(5) network, learn, input, train, neural [1007488, 4083 words, c=0.026]</text>
+<line x1="69" y1="94" x2="79" y2="94" stroke="#000000" stroke-width="1.25"/>
+<rect x="82" y="84" width="469" height="20" fill="#ffffff"/>
+<text x="84" y="98" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(13) system, gener, result, comput, number [678175, 3094 words, c=0.028]</text>
+<line x1="89" y1="114" x2="99" y2="114" stroke="#000000" stroke-width="1.25"/>
+<rect x="102" y="104" width="473" height="20" fill="#ffffff"/>
+<text x="104" y="118" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(19) gener, result, comput, number, process [580670, 2320 words, c=0.025]</text>
+<line x1="109" y1="134" x2="119" y2="134" stroke="#000000" stroke-width="1.25"/>
+<rect x="122" y="124" width="473" height="20" fill="#ffffff"/>
+<text x="124" y="138" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(63) gener, result, comput, number, process [395570, 1385 words, c=0.017]</text>
+<line x1="109" y1="154" x2="119" y2="154" stroke="#000000" stroke-width="1.25"/>
+<line x1="109" y1="124" x2="109" y2="154" stroke="#000000" stroke-width="1.25"/>
+<rect x="122" y="144" width="430" height="20" fill="#ffffff"/>
+<text x="124" y="158" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(38) present, posit, effect, singl, simul [185100, 935 words, c=0.049]</text>
+<line x1="129" y1="174" x2="139" y2="174" stroke="#000000" stroke-width="1.25"/>
+<rect x="142" y="164" width="398" height="20" fill="#ffffff"/>
+<text x="144" y="178" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(68) posit, line, scale, center, locat [52188, 334 words, c=0.123]</text>
+<line x1="129" y1="194" x2="139" y2="194" stroke="#000000" stroke-width="1.25"/>
+<line x1="129" y1="164" x2="129" y2="194" stroke="#000000" stroke-width="1.25"/>
+<rect x="142" y="184" width="441" height="20" fill="#ffffff"/>
+<text x="144" y="198" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(48) present, effect, singl, simul, similar [132912, 601 words, c=0.060]</text>
+<line x1="89" y1="214" x2="99" y2="214" stroke="#000000" stroke-width="1.25"/>
+<line x1="89" y1="104" x2="89" y2="214" stroke="#000000" stroke-width="1.25"/>
+<rect x="102" y="204" width="495" height="20" fill="#ffffff"/>
+<text x="104" y="218" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(20) system, pattern, level, architectur, implement [97505, 774 words, c=0.141]</text>
+<line x1="109" y1="234" x2="119" y2="234" stroke="#000000" stroke-width="1.25"/>
+<rect x="122" y="224" width="478" height="20" fill="#ffffff"/>
+<text x="124" y="238" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(33) system, level, architectur, implement, oper [66164, 398 words, c=0.155]</text>
+<line x1="129" y1="254" x2="139" y2="254" stroke="#000000" stroke-width="1.25"/>
+<rect x="142" y="244" width="478" height="20" fill="#ffffff"/>
+<text x="144" y="258" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(74) system, level, architectur, implement, oper [42353, 192 words, c=0.143]</text>
+<line x1="129" y1="274" x2="139" y2="274" stroke="#000000" stroke-width="1.25"/>
+<line x1="129" y1="244" x2="129" y2="274" stroke="#000000" stroke-width="1.25"/>
+<rect x="142" y="264" width="448" height="20" fill="#ffffff"/>
+<text x="144" y="278" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(75) machin, decis, search, program, block [23811, 206 words, c=0.248]</text>
+<line x1="109" y1="294" x2="119" y2="294" stroke="#000000" stroke-width="1.25"/>
+<line x1="109" y1="224" x2="109" y2="294" stroke="#000000" stroke-width="1.25"/>
+<rect x="122" y="284" width="451" height="20" fill="#ffffff"/>
+<text x="124" y="298" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(40) pattern, memori, modul, associ, attent [31341, 376 words, c=0.280]</text>
+<line x1="69" y1="314" x2="79" y2="314" stroke="#000000" stroke-width="1.25"/>
+<line x1="69" y1="84" x2="69" y2="314" stroke="#000000" stroke-width="1.25"/>
+<rect x="82" y="304" width="427" height="20" fill="#ffffff"/>
+<text x="84" y="318" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(8) network, learn, input, train, neural [329313, 989 words, c=0.073]</text>
+<line x1="89" y1="334" x2="99" y2="334" stroke="#000000" stroke-width="1.25"/>
+<rect x="102" y="324" width="400" height="20" fill="#ffffff"/>
+<text x="104" y="338" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(10) learn, train, set, data, weight [240681, 978 words, c=0.086]</text>
+<line x1="109" y1="354" x2="119" y2="354" stroke="#000000" stroke-width="1.25"/>
+<rect x="122" y="344" width="441" height="20" fill="#ffffff"/>
+<text x="124" y="358" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(18) learn, task, represent, node, structur [88614, 447 words, c=0.167]</text>
+<line x1="129" y1="374" x2="139" y2="374" stroke="#000000" stroke-width="1.25"/>
+<rect x="142" y="364" width="465" height="20" fill="#ffffff"/>
+<text x="144" y="378" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(31) represent, node, structur, sequenc, state [44957, 233 words, c=0.246]</text>
+<line x1="149" y1="394" x2="159" y2="394" stroke="#000000" stroke-width="1.25"/>
+<rect x="162" y="384" width="423" height="20" fill="#ffffff"/>
+<text x="164" y="398" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(39) node, state, tree, stochast, transit [22097, 120 words, c=0.405]</text>
+<line x1="169" y1="414" x2="179" y2="414" stroke="#000000" stroke-width="1.25"/>
+<rect x="182" y="404" width="395" height="20" fill="#ffffff"/>
+<text x="184" y="418" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(161) node, tree, partit, split, branch [9625, 46 words, c=0.383]</text>
+<line x1="169" y1="434" x2="179" y2="434" stroke="#000000" stroke-width="1.25"/>
+<line x1="169" y1="404" x2="169" y2="434" stroke="#000000" stroke-width="1.25"/>
+<rect x="182" y="424" width="438" height="20" fill="#ffffff"/>
+<text x="184" y="438" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(92) state, stochast, transit, markov, hmm [12472, 74 words, c=0.410]</text>
+<line x1="149" y1="454" x2="159" y2="454" stroke="#000000" stroke-width="1.25"/>
+<line x1="149" y1="384" x2="149" y2="454" stroke="#000000" stroke-width="1.25"/>
+<rect x="162" y="444" width="488" height="20" fill="#ffffff"/>
+<text x="164" y="458" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(64) represent, structur, sequenc, context, recurr [22860, 113 words, c=0.288]</text>
+<line x1="129" y1="474" x2="139" y2="474" stroke="#000000" stroke-width="1.25"/>
+<line x1="129" y1="364" x2="129" y2="474" stroke="#000000" stroke-width="1.25"/>
+<rect x="142" y="464" width="448" height="20" fill="#ffffff"/>
+<text x="144" y="478" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(44) learn, task, expert, domain, knowledg [43657, 214 words, c=0.194]</text>
+<line x1="109" y1="494" x2="119" y2="494" stroke="#000000" stroke-width="1.25"/>
+<line x1="109" y1="344" x2="109" y2="494" stroke="#000000" stroke-width="1.25"/>
+<rect x="122" y="484" width="400" height="20" fill="#ffffff"/>
+<text x="124" y="498" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(25) train, set, data, weight, error [152067, 531 words, c=0.080]</text>
+<line x1="129" y1="514" x2="139" y2="514" stroke="#000000" stroke-width="1.25"/>
+<rect x="142" y="504" width="389" height="20" fill="#ffffff"/>
+<text x="144" y="518" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(45) weight, rate, term, cross, bit [60808, 440 words, c=0.135]</text>
+<line x1="129" y1="534" x2="139" y2="534" stroke="#000000" stroke-width="1.25"/>
+<line x1="129" y1="504" x2="129" y2="534" stroke="#000000" stroke-width="1.25"/>
+<rect x="142" y="524" width="392" height="20" fill="#ffffff"/>
+<text x="144" y="538" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(50) train, set, data, error, perform [91259, 91 words, c=0.084]</text>
+<line x1="89" y1="554" x2="99" y2="554" stroke="#000000" stroke-width="1.25"/>
+<line x1="89" y1="324" x2="89" y2="554" stroke="#000000" stroke-width="1.25"/>
+<rect x="102" y="544" width="424" height="20" fill="#ffffff"/>
+<text x="104" y="558" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(37) network, input, neural, unit, output [88632, 11 words, c=0.103]</text>
+<line x1="109" y1="574" x2="119" y2="574" stroke="#000000" stroke-width="1.25"/>
+<rect x="122" y="564" width="385" height="20" fill="#ffffff"/>
+<text x="124" y="578" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(49) network, input, neural, output [61584, 4 words, c=0.127]</text>
+<line x1="109" y1="594" x2="119" y2="594" stroke="#000000" stroke-width="1.25"/>
+<line x1="109" y1="564" x2="109" y2="594" stroke="#000000" stroke-width="1.25"/>
+<rect x="122" y="584" width="390" height="20" fill="#ffffff"/>
+<text x="124" y="598" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(93) unit, layer, hidden, net, propag [27048, 7 words, c=0.188]</text>
+<line x1="49" y1="614" x2="59" y2="614" stroke="#000000" stroke-width="1.25"/>
+<line x1="49" y1="64" x2="49" y2="614" stroke="#000000" stroke-width="1.25"/>
+<rect x="62" y="604" width="488" height="20" fill="#ffffff"/>
+<text x="64" y="618" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(7) model, function, algorithm, problem, estim [542358, 2251 words, c=0.047]</text>
+<line x1="69" y1="634" x2="79" y2="634" stroke="#000000" stroke-width="1.25"/>
+<rect x="82" y="624" width="427" height="20" fill="#ffffff"/>
+<text x="84" y="638" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(14) class, rule, classifi, exampl, bound [96524, 774 words, c=0.194]</text>
+<line x1="89" y1="654" x2="99" y2="654" stroke="#000000" stroke-width="1.25"/>
+<rect x="102" y="644" width="427" height="20" fill="#ffffff"/>
+<text x="104" y="658" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(17) class, rule, classifi, exampl, bound [69687, 481 words, c=0.214]</text>
+<line x1="109" y1="674" x2="119" y2="674" stroke="#000000" stroke-width="1.25"/>
+<rect x="122" y="664" width="439" height="20" fill="#ffffff"/>
+<text x="124" y="678" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(59) exampl, bound, lower, theorem, loss [29731, 204 words, c=0.241]</text>
+<line x1="109" y1="694" x2="119" y2="694" stroke="#000000" stroke-width="1.25"/>
+<line x1="109" y1="664" x2="109" y2="694" stroke="#000000" stroke-width="1.25"/>
+<rect x="122" y="684" width="428" height="20" fill="#ffffff"/>
+<text x="124" y="698" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(32) class, rule, classifi, classif, distanc [39956, 277 words, c=0.259]</text>
+<line x1="129" y1="714" x2="139" y2="714" stroke="#000000" stroke-width="1.25"/>
+<rect x="142" y="704" width="451" height="20" fill="#ffffff"/>
+<text x="144" y="718" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(96) class, classifi, classif, distanc, neighbor [17833, 42 words, c=0.282]</text>
+<line x1="129" y1="734" x2="139" y2="734" stroke="#000000" stroke-width="1.25"/>
+<line x1="129" y1="704" x2="129" y2="734" stroke="#000000" stroke-width="1.25"/>
+<rect x="142" y="724" width="419" height="20" fill="#ffffff"/>
+<text x="144" y="738" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(58) rule, label, competit, index, queri [22123, 235 words, c=0.324]</text>
+<line x1="89" y1="754" x2="99" y2="754" stroke="#000000" stroke-width="1.25"/>
+<line x1="89" y1="644" x2="89" y2="754" stroke="#000000" stroke-width="1.25"/>
+<rect x="102" y="744" width="440" height="20" fill="#ffffff"/>
+<text x="104" y="758" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(35) cluster, match, energi, graph, assign [26837, 293 words, c=0.346]</text>
+<line x1="109" y1="774" x2="119" y2="774" stroke="#000000" stroke-width="1.25"/>
+<rect x="122" y="764" width="440" height="20" fill="#ffffff"/>
+<text x="124" y="778" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(70) cluster, match, energi, graph, assign [17888, 149 words, c=0.350]</text>
+<line x1="109" y1="794" x2="119" y2="794" stroke="#000000" stroke-width="1.25"/>
+<line x1="109" y1="764" x2="109" y2="794" stroke="#000000" stroke-width="1.25"/>
+<rect x="122" y="784" width="464" height="20" fill="#ffffff"/>
+<text x="124" y="798" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(101) overlap, teacher, student, committe, phy [8949, 144 words, c=0.542]</text>
+<line x1="69" y1="814" x2="79" y2="814" stroke="#000000" stroke-width="1.25"/>
+<line x1="69" y1="624" x2="69" y2="814" stroke="#000000" stroke-width="1.25"/>
+<rect x="82" y="804" width="496" height="20" fill="#ffffff"/>
+<text x="84" y="818" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(11) model, function, algorithm, problem, estim [445834, 1477 words, c=0.046]</text>
+<line x1="89" y1="834" x2="99" y2="834" stroke="#000000" stroke-width="1.25"/>
+<rect x="102" y="824" width="494" height="20" fill="#ffffff"/>
+<text x="104" y="838" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(16) model, function, algorithm, problem, point [372736, 1247 words, c=0.047]</text>
+<line x1="109" y1="854" x2="119" y2="854" stroke="#000000" stroke-width="1.25"/>
+<rect x="122" y="844" width="443" height="20" fill="#ffffff"/>
+<text x="124" y="858" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(21) model, vector, space, linear, predict [112860, 592 words, c=0.121]</text>
+<line x1="129" y1="874" x2="139" y2="874" stroke="#000000" stroke-width="1.25"/>
+<rect x="142" y="864" width="451" height="20" fill="#ffffff"/>
+<text x="144" y="878" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(46) vector, space, compon, analysi, matrix [46530, 271 words, c=0.173]</text>
+<line x1="129" y1="894" x2="139" y2="894" stroke="#000000" stroke-width="1.25"/>
+<line x1="129" y1="864" x2="129" y2="894" stroke="#000000" stroke-width="1.25"/>
+<rect x="142" y="884" width="463" height="20" fill="#ffffff"/>
+<text x="144" y="898" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(29) model, linear, predict, nonlinear, normal [66330, 321 words, c=0.168]</text>
+<line x1="149" y1="914" x2="159" y2="914" stroke="#000000" stroke-width="1.25"/>
+<rect x="162" y="904" width="91" height="20" fill="#ffffff"/>
+<text x="164" y="918" font-family="sans-serif" font-size="12" fill="#000000" xml:space="preserve">model [20484]</text>
+<line x1="149" y1="934" x2="159" y2="934" stroke="#000000" stroke-width="1.25"/>
+<line x1="149" y1="904" x2="149" y2="934" stroke="#000000" stroke-width="1.25"/>
+<rect x="162" y="924" width="451" height="20" fill="#ffffff"/>
+<text x="164" y="938" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(36) linear, predict, nonlinear, normal, basi [45846, 320 words, c=0.200]</text>
+<line x1="169" y1="954" x2="179" y2="954" stroke="#000000" stroke-width="1.25"/>
+<rect x="182" y="944" width="451" height="20" fill="#ffffff"/>
+<text x="184" y="958" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(69) linear, nonlinear, normal, basi, project [31045, 214 words, c=0.205]</text>
+<line x1="169" y1="974" x2="179" y2="974" stroke="#000000" stroke-width="1.25"/>
+<line x1="169" y1="944" x2="169" y2="974" stroke="#000000" stroke-width="1.25"/>
+<rect x="182" y="964" width="441" height="20" fill="#ffffff"/>
+<text x="184" y="978" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(81) predict, kernel, regress, instanc, risk [14801, 106 words, c=0.372]</text>
+<line x1="109" y1="994" x2="119" y2="994" stroke="#000000" stroke-width="1.25"/>
+<line x1="109" y1="844" x2="109" y2="994" stroke="#000000" stroke-width="1.25"/>
+<rect x="122" y="984" width="475" height="20" fill="#ffffff"/>
+<text x="124" y="998" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(26) function, algorithm, problem, point, case [259876, 655 words, c=0.047]</text>
+<line x1="129" y1="1014" x2="139" y2="1014" stroke="#000000" stroke-width="1.25"/>
+<rect x="142" y="1004" width="453" height="20" fill="#ffffff"/>
+<text x="144" y="1018" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(34) algorithm, problem, point, optim, local [80772, 160 words, c=0.127]</text>
+<line x1="149" y1="1034" x2="159" y2="1034" stroke="#000000" stroke-width="1.25"/>
+<rect x="162" y="1024" width="473" height="20" fill="#ffffff"/>
+<text x="164" y="1038" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(72) algorithm, optim, converg, minim, gradient [39336, 69 words, c=0.157]</text>
+<line x1="149" y1="1054" x2="159" y2="1054" stroke="#000000" stroke-width="1.25"/>
+<line x1="149" y1="1024" x2="149" y2="1054" stroke="#000000" stroke-width="1.25"/>
+<rect x="162" y="1044" width="415" height="20" fill="#ffffff"/>
+<text x="164" y="1058" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(55) problem, point, local, equat, solut [41436, 91 words, c=0.179]</text>
+<line x1="129" y1="1074" x2="139" y2="1074" stroke="#000000" stroke-width="1.25"/>
+<line x1="129" y1="1004" x2="129" y2="1074" stroke="#000000" stroke-width="1.25"/>
+<rect x="142" y="1064" width="457" height="20" fill="#ffffff"/>
+<text x="144" y="1078" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(66) function, case, approxim, order, mean [179104, 495 words, c=0.036]</text>
+<line x1="89" y1="1094" x2="99" y2="1094" stroke="#000000" stroke-width="1.25"/>
+<line x1="89" y1="824" x2="89" y2="1094" stroke="#000000" stroke-width="1.25"/>
+<rect x="102" y="1084" width="468" height="20" fill="#ffffff"/>
+<text x="104" y="1098" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(54) estim, paramet, distribut, probabl, sampl [73098, 230 words, c=0.102]</text>
+<line x1="29" y1="1114" x2="39" y2="1114" stroke="#000000" stroke-width="1.25"/>
+<line x1="29" y1="44" x2="29" y2="1114" stroke="#000000" stroke-width="1.25"/>
+<rect x="42" y="1104" width="441" height="20" fill="#ffffff"/>
+<text x="44" y="1118" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(4) imag, featur, control, map, recognit [154997, 1136 words, c=0.240]</text>
+<line x1="49" y1="1134" x2="59" y2="1134" stroke="#000000" stroke-width="1.25"/>
+<rect x="62" y="1124" width="438" height="20" fill="#ffffff"/>
+<text x="64" y="1138" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(12) imag, featur, recognit, object, target [86143, 616 words, c=0.225]</text>
+<line x1="69" y1="1154" x2="79" y2="1154" stroke="#000000" stroke-width="1.25"/>
+<rect x="82" y="1144" width="441" height="20" fill="#ffffff"/>
+<text x="84" y="1158" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(41) word, speech, speaker, acoust, score [25129, 339 words, c=0.348]</text>
+<line x1="69" y1="1174" x2="79" y2="1174" stroke="#000000" stroke-width="1.25"/>
+<line x1="69" y1="1144" x2="69" y2="1174" stroke="#000000" stroke-width="1.25"/>
+<rect x="82" y="1164" width="438" height="20" fill="#ffffff"/>
+<text x="84" y="1178" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(27) imag, featur, recognit, object, target [61014, 277 words, c=0.190]</text>
+<line x1="89" y1="1194" x2="99" y2="1194" stroke="#000000" stroke-width="1.25"/>
+<rect x="102" y="1184" width="457" height="20" fill="#ffffff"/>
+<text x="104" y="1198" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(73) featur, recognit, segment, digit, extract [25964, 117 words, c=0.233]</text>
+<line x1="89" y1="1214" x2="99" y2="1214" stroke="#000000" stroke-width="1.25"/>
+<line x1="89" y1="1184" x2="89" y2="1214" stroke="#000000" stroke-width="1.25"/>
+<rect x="102" y="1204" width="440" height="20" fill="#ffffff"/>
+<text x="104" y="1218" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(43) imag, object, target, transform, view [35050, 160 words, c=0.246]</text>
+<line x1="49" y1="1234" x2="59" y2="1234" stroke="#000000" stroke-width="1.25"/>
+<line x1="49" y1="1124" x2="49" y2="1234" stroke="#000000" stroke-width="1.25"/>
+<rect x="62" y="1224" width="443" height="20" fill="#ffffff"/>
+<text x="64" y="1238" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(15) control, map, action, polici, trajectori [68854, 520 words, c=0.268]</text>
+<line x1="69" y1="1254" x2="79" y2="1254" stroke="#000000" stroke-width="1.25"/>
+<rect x="82" y="1244" width="434" height="20" fill="#ffffff"/>
+<text x="84" y="1258" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(30) control, map, trajectori, ey, forward [45460, 362 words, c=0.244]</text>
+<line x1="89" y1="1274" x2="99" y2="1274" stroke="#000000" stroke-width="1.25"/>
+<rect x="102" y="1264" width="426" height="20" fill="#ffffff"/>
+<text x="104" y="1278" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(42) control, map, forward, gain, organ [33152, 263 words, c=0.262]</text>
+<line x1="89" y1="1294" x2="99" y2="1294" stroke="#000000" stroke-width="1.25"/>
+<line x1="89" y1="1264" x2="89" y2="1294" stroke="#000000" stroke-width="1.25"/>
+<rect x="102" y="1284" width="449" height="20" fill="#ffffff"/>
+<text x="104" y="1298" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(106) trajectori, ey, movement, motor, veloc [12308, 99 words, c=0.384]</text>
+<line x1="69" y1="1314" x2="79" y2="1314" stroke="#000000" stroke-width="1.25"/>
+<line x1="69" y1="1244" x2="69" y2="1314" stroke="#000000" stroke-width="1.25"/>
+<rect x="82" y="1304" width="445" height="20" fill="#ffffff"/>
+<text x="84" y="1318" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(61) action, polici, reinforc, environ, robot [23394, 158 words, c=0.295]</text>
+<line x1="9" y1="1334" x2="19" y2="1334" stroke="#000000" stroke-width="1.25"/>
+<line x1="9" y1="24" x2="9" y2="1334" stroke="#000000" stroke-width="1.25"/>
+<rect x="22" y="1324" width="425" height="20" fill="#ffffff"/>
+<text x="24" y="1338" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(6) neuron, activ, cell, signal, dynam [227313, 1478 words, c=0.117]</text>
+<line x1="29" y1="1354" x2="39" y2="1354" stroke="#000000" stroke-width="1.25"/>
+<rect x="42" y="1344" width="430" height="20" fill="#ffffff"/>
+<text x="44" y="1358" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(9) activ, cell, signal, dynam, connect [178898, 1171 words, c=0.129]</text>
+<line x1="49" y1="1374" x2="59" y2="1374" stroke="#000000" stroke-width="1.25"/>
+<rect x="62" y="1364" width="414" height="20" fill="#ffffff"/>
+<text x="64" y="1378" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(22) activ, cell, connect, field, direct [110060, 686 words, c=0.122]</text>
+<line x1="69" y1="1394" x2="79" y2="1394" stroke="#000000" stroke-width="1.25"/>
+<rect x="82" y="1384" width="454" height="20" fill="#ffffff"/>
+<text x="84" y="1398" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(51) direct, respons, visual, motion, tempor [51009, 339 words, c=0.149]</text>
+<line x1="69" y1="1414" x2="79" y2="1414" stroke="#000000" stroke-width="1.25"/>
+<line x1="69" y1="1384" x2="69" y2="1414" stroke="#000000" stroke-width="1.25"/>
+<rect x="82" y="1404" width="419" height="20" fill="#ffffff"/>
+<text x="84" y="1418" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(47) activ, cell, connect, field, develop [59051, 347 words, c=0.136]</text>
+<line x1="49" y1="1434" x2="59" y2="1434" stroke="#000000" stroke-width="1.25"/>
+<line x1="49" y1="1364" x2="49" y2="1434" stroke="#000000" stroke-width="1.25"/>
+<rect x="62" y="1424" width="414" height="20" fill="#ffffff"/>
+<text x="64" y="1438" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(23) signal, dynam, nois, adapt, filter [68838, 485 words, c=0.191]</text>
+<line x1="69" y1="1454" x2="79" y2="1454" stroke="#000000" stroke-width="1.25"/>
+<rect x="82" y="1444" width="422" height="20" fill="#ffffff"/>
+<text x="84" y="1458" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(28) signal, nois, filter, code, frequenc [44619, 381 words, c=0.254]</text>
+<line x1="89" y1="1474" x2="99" y2="1474" stroke="#000000" stroke-width="1.25"/>
+<rect x="102" y="1464" width="433" height="20" fill="#ffffff"/>
+<text x="104" y="1478" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(62) signal, nois, filter, frequenc, channel [23756, 92 words, c=0.291]</text>
+<line x1="89" y1="1494" x2="99" y2="1494" stroke="#000000" stroke-width="1.25"/>
+<line x1="89" y1="1464" x2="89" y2="1494" stroke="#000000" stroke-width="1.25"/>
+<rect x="102" y="1484" width="407" height="20" fill="#ffffff"/>
+<text x="104" y="1498" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(53) code, encod, trial, record, place [20863, 289 words, c=0.356]</text>
+<line x1="69" y1="1514" x2="79" y2="1514" stroke="#000000" stroke-width="1.25"/>
+<line x1="69" y1="1444" x2="69" y2="1514" stroke="#000000" stroke-width="1.25"/>
+<rect x="82" y="1504" width="441" height="20" fill="#ffffff"/>
+<text x="84" y="1518" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(87) dynam, adapt, phase, behavior, delai [24219, 104 words, c=0.222]</text>
+<line x1="29" y1="1534" x2="39" y2="1534" stroke="#000000" stroke-width="1.25"/>
+<line x1="29" y1="1344" x2="29" y2="1534" stroke="#000000" stroke-width="1.25"/>
+<rect x="42" y="1524" width="446" height="20" fill="#ffffff"/>
+<text x="44" y="1538" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(24) neuron, current, circuit, spike, analog [48415, 307 words, c=0.266]</text>
+<line x1="49" y1="1554" x2="59" y2="1554" stroke="#000000" stroke-width="1.25"/>
+<rect x="62" y="1544" width="432" height="20" fill="#ffffff"/>
+<text x="64" y="1558" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(57) neuron, current, spike, fire, potenti [34964, 231 words, c=0.207]</text>
+<line x1="49" y1="1574" x2="59" y2="1574" stroke="#000000" stroke-width="1.25"/>
+<line x1="49" y1="1544" x2="49" y2="1574" stroke="#000000" stroke-width="1.25"/>
+<rect x="62" y="1564" width="411" height="20" fill="#ffffff"/>
+<text x="64" y="1578" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(303) circuit, analog, chip, voltag, vlsi [13451, 76 words, c=0.176]</text>
+</svg>

@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="858" height="404" viewBox="0 0 858 404" font-family="sans-serif" font-size="12">
+<rect x="0" y="0" width="858" height="404" fill="#ffffff"/>
+<line x1="64" y1="356.0" x2="624" y2="356.0" stroke="#dddddd" stroke-width="1"/>
+<text x="56" y="356.0" text-anchor="end" dominant-baseline="middle" fill="#000000">0</text>
+<line x1="64" y1="288.0" x2="624" y2="288.0" stroke="#dddddd" stroke-width="1"/>
+<text x="56" y="288.0" text-anchor="end" dominant-baseline="middle" fill="#000000">0.05</text>
+<line x1="64" y1="220.0" x2="624" y2="220.0" stroke="#dddddd" stroke-width="1"/>
+<text x="56" y="220.0" text-anchor="end" dominant-baseline="middle" fill="#000000">0.1</text>
+<line x1="64" y1="152.0" x2="624" y2="152.0" stroke="#dddddd" stroke-width="1"/>
+<text x="56" y="152.0" text-anchor="end" dominant-baseline="middle" fill="#000000">0.15</text>
+<line x1="64" y1="84.0" x2="624" y2="84.0" stroke="#dddddd" stroke-width="1"/>
+<text x="56" y="84.0" text-anchor="end" dominant-baseline="middle" fill="#000000">0.2</text>
+<line x1="64" y1="16.0" x2="624" y2="16.0" stroke="#dddddd" stroke-width="1"/>
+<text x="56" y="16.0" text-anchor="end" dominant-baseline="middle" fill="#000000">0.25</text>
+<line x1="64.0" y1="16" x2="64.0" y2="356" stroke="#dddddd" stroke-width="1"/>
+<text x="64.0" y="374" text-anchor="middle" fill="#000000">0</text>
+<line x1="204.0" y1="16" x2="204.0" y2="356" stroke="#dddddd" stroke-width="1"/>
+<text x="204.0" y="374" text-anchor="middle" fill="#000000">20</text>
+<line x1="344.0" y1="16" x2="344.0" y2="356" stroke="#dddddd" stroke-width="1"/>
+<text x="344.0" y="374" text-anchor="middle" fill="#000000">40</text>
+<line x1="484.0" y1="16" x2="484.0" y2="356" stroke="#dddddd" stroke-width="1"/>
+<text x="484.0" y="374" text-anchor="middle" fill="#000000">60</text>
+<line x1="624.0" y1="16" x2="624.0" y2="356" stroke="#dddddd" stroke-width="1"/>
+<text x="624.0" y="374" text-anchor="middle" fill="#000000">80</text>
+<rect x="64" y="16" width="560" height="340" fill="none" stroke="#000000" stroke-width="1"/>
+<text x="344" y="394" text-anchor="middle" fill="#000000">number of homonyms</text>
+<text transform="translate(16,186) rotate(-90)" text-anchor="middle" fill="#000000">error rate</text>
+<path d="M64.0 323.2 L134.0 269.4 L204.0 245.0 L344.0 150.4 L624.0 51.1" fill="none" stroke="#0072b2" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="64.0" cy="323.2" r="3.2" fill="#0072b2"/>
+<circle cx="134.0" cy="269.4" r="3.2" fill="#0072b2"/>
+<circle cx="204.0" cy="245.0" r="3.2" fill="#0072b2"/>
+<circle cx="344.0" cy="150.4" r="3.2" fill="#0072b2"/>
+<circle cx="624.0" cy="51.1" r="3.2" fill="#0072b2"/>
+<line x1="640" y1="26" x2="662" y2="26" stroke="#0072b2" stroke-width="1.6"/>
+<circle cx="651.0" cy="26.0" r="3.2" fill="#0072b2"/>
+<text x="668" y="26" dominant-baseline="middle" fill="#000000">Topic Grouper</text>
+<path d="M64.0 322.5 L134.0 320.7 L204.0 311.7 L344.0 279.7 L624.0 256.3" fill="none" stroke="#d55e00" stroke-width="1.6" stroke-linejoin="round"/>
+<rect x="60.8" y="319.3" width="6.4" height="6.4" fill="#d55e00"/>
+<rect x="130.8" y="317.5" width="6.4" height="6.4" fill="#d55e00"/>
+<rect x="200.8" y="308.5" width="6.4" height="6.4" fill="#d55e00"/>
+<rect x="340.8" y="276.5" width="6.4" height="6.4" fill="#d55e00"/>
+<rect x="620.8" y="253.1" width="6.4" height="6.4" fill="#d55e00"/>
+<line x1="640" y1="46" x2="662" y2="46" stroke="#d55e00" stroke-width="1.6"/>
+<rect x="647.8" y="42.8" width="6.4" height="6.4" fill="#d55e00"/>
+<text x="668" y="46" dominant-baseline="middle" fill="#000000">Topic Grouper with senses</text>
+<path d="M64.0 327.6 L134.0 323.4 L204.0 318.1 L344.0 309.6 L624.0 299.1" fill="none" stroke="#009e73" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="64.0,323.4 59.8,330.8 68.2,330.8" fill="#009e73"/>
+<polygon points="134.0,319.2 129.8,326.6 138.2,326.6" fill="#009e73"/>
+<polygon points="204.0,313.9 199.8,321.3 208.2,321.3" fill="#009e73"/>
+<polygon points="344.0,305.4 339.8,312.8 348.2,312.8" fill="#009e73"/>
+<polygon points="624.0,294.9 619.8,302.3 628.2,302.3" fill="#009e73"/>
+<line x1="640" y1="66" x2="662" y2="66" stroke="#009e73" stroke-width="1.6"/>
+<polygon points="651.0,61.8 646.8,69.2 655.2,69.2" fill="#009e73"/>
+<text x="668" y="66" dominant-baseline="middle" fill="#000000">LDA</text>
+<path d="M64.0 325.8 L134.0 327.4 L204.0 327.8 L344.0 326.3 L624.0 325.9" fill="none" stroke="#cc79a7" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="64.0,321.6 68.2,325.8 64.0,330.0 59.8,325.8" fill="#cc79a7"/>
+<polygon points="134.0,323.2 138.2,327.4 134.0,331.6 129.8,327.4" fill="#cc79a7"/>
+<polygon points="204.0,323.6 208.2,327.8 204.0,332.0 199.8,327.8" fill="#cc79a7"/>
+<polygon points="344.0,322.1 348.2,326.3 344.0,330.5 339.8,326.3" fill="#cc79a7"/>
+<polygon points="624.0,321.7 628.2,325.9 624.0,330.1 619.8,325.9" fill="#cc79a7"/>
+<line x1="640" y1="86" x2="662" y2="86" stroke="#cc79a7" stroke-width="1.6"/>
+<polygon points="651.0,81.8 655.2,86.0 651.0,90.2 646.8,86.0" fill="#cc79a7"/>
+<text x="668" y="86" dominant-baseline="middle" fill="#000000">LDA, alpha vector optimized</text>
+</svg>

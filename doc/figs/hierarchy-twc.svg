@@ -1,0 +1,278 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="558" height="1588" viewBox="0 0 558 1588">
+<rect x="2" y="4" width="323" height="20" fill="#ffffff"/>
+<text x="4" y="18" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(1) 82, 28, 32, 76, 10 [134992, 393 words, c=0.084]</text>
+<line x1="9" y1="34" x2="19" y2="34" stroke="#000000" stroke-width="1.25"/>
+<rect x="22" y="24" width="315" height="20" fill="#ffffff"/>
+<text x="24" y="38" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(4) 82, 28, 32, 76, 10 [103731, 98 words, c=0.026]</text>
+<line x1="29" y1="54" x2="39" y2="54" stroke="#000000" stroke-width="1.25"/>
+<rect x="42" y="44" width="300" height="20" fill="#ffffff"/>
+<text x="44" y="58" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(5) 82, 28, 32, 76, 5 [93984, 87 words, c=0.029]</text>
+<line x1="49" y1="74" x2="59" y2="74" stroke="#000000" stroke-width="1.25"/>
+<rect x="62" y="64" width="300" height="20" fill="#ffffff"/>
+<text x="64" y="78" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(6) 82, 28, 32, 76, 5 [87915, 79 words, c=0.031]</text>
+<line x1="69" y1="94" x2="79" y2="94" stroke="#000000" stroke-width="1.25"/>
+<rect x="82" y="84" width="300" height="20" fill="#ffffff"/>
+<text x="84" y="98" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(7) 82, 28, 32, 76, 5 [79346, 74 words, c=0.034]</text>
+<line x1="89" y1="114" x2="99" y2="114" stroke="#000000" stroke-width="1.25"/>
+<rect x="102" y="104" width="300" height="20" fill="#ffffff"/>
+<text x="104" y="118" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(8) 82, 28, 32, 76, 5 [69767, 63 words, c=0.039]</text>
+<line x1="109" y1="134" x2="119" y2="134" stroke="#000000" stroke-width="1.25"/>
+<rect x="122" y="124" width="300" height="20" fill="#ffffff"/>
+<text x="124" y="138" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(9) 82, 28, 32, 76, 5 [57657, 46 words, c=0.047]</text>
+<line x1="129" y1="154" x2="139" y2="154" stroke="#000000" stroke-width="1.25"/>
+<rect x="142" y="144" width="307" height="20" fill="#ffffff"/>
+<text x="144" y="158" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(10) 82, 28, 32, 5, 61 [46302, 37 words, c=0.058]</text>
+<line x1="149" y1="174" x2="159" y2="174" stroke="#000000" stroke-width="1.25"/>
+<rect x="162" y="164" width="307" height="20" fill="#ffffff"/>
+<text x="164" y="178" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(11) 82, 28, 5, 61, 26 [39613, 32 words, c=0.067]</text>
+<line x1="169" y1="194" x2="179" y2="194" stroke="#000000" stroke-width="1.25"/>
+<rect x="182" y="184" width="307" height="20" fill="#ffffff"/>
+<text x="184" y="198" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(12) 82, 28, 5, 26, 33 [27105, 19 words, c=0.100]</text>
+<line x1="189" y1="214" x2="199" y2="214" stroke="#000000" stroke-width="1.25"/>
+<rect x="202" y="204" width="300" height="20" fill="#ffffff"/>
+<text x="204" y="218" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(14) 5, 84, 93, 0, 52 [11375, 10 words, c=0.237]</text>
+<line x1="209" y1="234" x2="219" y2="234" stroke="#000000" stroke-width="1.25"/>
+<rect x="222" y="224" width="292" height="20" fill="#ffffff"/>
+<text x="224" y="238" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(27) 84, 93, 0, 30, 31 [6254, 7 words, c=0.364]</text>
+<line x1="229" y1="254" x2="239" y2="254" stroke="#000000" stroke-width="1.25"/>
+<rect x="242" y="244" width="223" height="20" fill="#ffffff"/>
+<text x="244" y="258" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(55) 84, 0 [3112, 2 words, c=0.478]</text>
+<line x1="229" y1="274" x2="239" y2="274" stroke="#000000" stroke-width="1.25"/>
+<line x1="229" y1="244" x2="229" y2="274" stroke="#000000" stroke-width="1.25"/>
+<rect x="242" y="264" width="300" height="20" fill="#ffffff"/>
+<text x="244" y="278" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(49) 93, 30, 31, 18, 14 [3142, 5 words, c=0.499]</text>
+<line x1="209" y1="294" x2="219" y2="294" stroke="#000000" stroke-width="1.25"/>
+<line x1="209" y1="224" x2="209" y2="294" stroke="#000000" stroke-width="1.25"/>
+<rect x="222" y="284" width="238" height="20" fill="#ffffff"/>
+<text x="224" y="298" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(32) 5, 52, 1 [5121, 3 words, c=0.397]</text>
+<line x1="229" y1="314" x2="239" y2="314" stroke="#000000" stroke-width="1.25"/>
+<rect x="242" y="304" width="55" height="20" fill="#ffffff"/>
+<text x="244" y="318" font-family="sans-serif" font-size="12" fill="#000000" xml:space="preserve">5 [2607]</text>
+<line x1="229" y1="334" x2="239" y2="334" stroke="#000000" stroke-width="1.25"/>
+<line x1="229" y1="304" x2="229" y2="334" stroke="#000000" stroke-width="1.25"/>
+<rect x="242" y="324" width="223" height="20" fill="#ffffff"/>
+<text x="244" y="338" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(63) 52, 1 [2514, 2 words, c=0.521]</text>
+<line x1="189" y1="354" x2="199" y2="354" stroke="#000000" stroke-width="1.25"/>
+<line x1="189" y1="204" x2="189" y2="354" stroke="#000000" stroke-width="1.25"/>
+<rect x="202" y="344" width="307" height="20" fill="#ffffff"/>
+<text x="204" y="358" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(13) 82, 28, 26, 33, 95 [15730, 9 words, c=0.174]</text>
+<line x1="209" y1="374" x2="219" y2="374" stroke="#000000" stroke-width="1.25"/>
+<rect x="222" y="364" width="300" height="20" fill="#ffffff"/>
+<text x="224" y="378" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(20) 28, 26, 22, 59, 62 [7899, 6 words, c=0.321]</text>
+<line x1="229" y1="394" x2="239" y2="394" stroke="#000000" stroke-width="1.25"/>
+<rect x="242" y="384" width="300" height="20" fill="#ffffff"/>
+<text x="244" y="398" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(43) 26, 22, 59, 62, 47 [3865, 5 words, c=0.455]</text>
+<line x1="229" y1="414" x2="239" y2="414" stroke="#000000" stroke-width="1.25"/>
+<line x1="229" y1="384" x2="229" y2="414" stroke="#000000" stroke-width="1.25"/>
+<rect x="242" y="404" width="62" height="20" fill="#ffffff"/>
+<text x="244" y="418" font-family="sans-serif" font-size="12" fill="#000000" xml:space="preserve">28 [4034]</text>
+<line x1="209" y1="434" x2="219" y2="434" stroke="#000000" stroke-width="1.25"/>
+<line x1="209" y1="364" x2="209" y2="434" stroke="#000000" stroke-width="1.25"/>
+<rect x="222" y="424" width="254" height="20" fill="#ffffff"/>
+<text x="224" y="438" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(21) 82, 33, 95 [7831, 3 words, c=0.318]</text>
+<line x1="229" y1="454" x2="239" y2="454" stroke="#000000" stroke-width="1.25"/>
+<rect x="242" y="444" width="62" height="20" fill="#ffffff"/>
+<text x="244" y="458" font-family="sans-serif" font-size="12" fill="#000000" xml:space="preserve">82 [4093]</text>
+<line x1="229" y1="474" x2="239" y2="474" stroke="#000000" stroke-width="1.25"/>
+<line x1="229" y1="444" x2="229" y2="474" stroke="#000000" stroke-width="1.25"/>
+<rect x="242" y="464" width="231" height="20" fill="#ffffff"/>
+<text x="244" y="478" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(46) 33, 95 [3738, 2 words, c=0.450]</text>
+<line x1="169" y1="494" x2="179" y2="494" stroke="#000000" stroke-width="1.25"/>
+<line x1="169" y1="184" x2="169" y2="494" stroke="#000000" stroke-width="1.25"/>
+<rect x="182" y="484" width="315" height="20" fill="#ffffff"/>
+<text x="184" y="498" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(18) 61, 57, 79, 15, 21 [12508, 13 words, c=0.212]</text>
+<line x1="189" y1="514" x2="199" y2="514" stroke="#000000" stroke-width="1.25"/>
+<rect x="202" y="504" width="300" height="20" fill="#ffffff"/>
+<text x="204" y="518" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(23) 57, 79, 15, 21, 99 [7280, 7 words, c=0.336]</text>
+<line x1="209" y1="534" x2="219" y2="534" stroke="#000000" stroke-width="1.25"/>
+<rect x="222" y="524" width="254" height="20" fill="#ffffff"/>
+<text x="224" y="538" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(48) 79, 21, 99 [3502, 3 words, c=0.453]</text>
+<line x1="209" y1="554" x2="219" y2="554" stroke="#000000" stroke-width="1.25"/>
+<line x1="209" y1="524" x2="209" y2="554" stroke="#000000" stroke-width="1.25"/>
+<rect x="222" y="544" width="277" height="20" fill="#ffffff"/>
+<text x="224" y="558" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(44) 57, 15, 25, 35 [3778, 4 words, c=0.457]</text>
+<line x1="189" y1="574" x2="199" y2="574" stroke="#000000" stroke-width="1.25"/>
+<line x1="189" y1="504" x2="189" y2="574" stroke="#000000" stroke-width="1.25"/>
+<rect x="202" y="564" width="300" height="20" fill="#ffffff"/>
+<text x="204" y="578" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(30) 61, 44, 37, 38, 85 [5228, 6 words, c=0.402]</text>
+<line x1="209" y1="594" x2="219" y2="594" stroke="#000000" stroke-width="1.25"/>
+<rect x="222" y="584" width="62" height="20" fill="#ffffff"/>
+<text x="224" y="598" font-family="sans-serif" font-size="12" fill="#000000" xml:space="preserve">61 [2568]</text>
+<line x1="209" y1="614" x2="219" y2="614" stroke="#000000" stroke-width="1.25"/>
+<line x1="209" y1="584" x2="209" y2="614" stroke="#000000" stroke-width="1.25"/>
+<rect x="222" y="604" width="300" height="20" fill="#ffffff"/>
+<text x="224" y="618" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(60) 44, 37, 38, 85, 45 [2660, 5 words, c=0.522]</text>
+<line x1="149" y1="634" x2="159" y2="634" stroke="#000000" stroke-width="1.25"/>
+<line x1="149" y1="164" x2="149" y2="634" stroke="#000000" stroke-width="1.25"/>
+<rect x="162" y="624" width="292" height="20" fill="#ffffff"/>
+<text x="164" y="638" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(25) 32, 9, 67, 89, 90 [6689, 5 words, c=0.346]</text>
+<line x1="169" y1="654" x2="179" y2="654" stroke="#000000" stroke-width="1.25"/>
+<rect x="182" y="644" width="269" height="20" fill="#ffffff"/>
+<text x="184" y="658" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(47) 9, 67, 89, 90 [3385, 4 words, c=0.476]</text>
+<line x1="169" y1="674" x2="179" y2="674" stroke="#000000" stroke-width="1.25"/>
+<line x1="169" y1="644" x2="169" y2="674" stroke="#000000" stroke-width="1.25"/>
+<rect x="182" y="664" width="62" height="20" fill="#ffffff"/>
+<text x="184" y="678" font-family="sans-serif" font-size="12" fill="#000000" xml:space="preserve">32 [3304]</text>
+<line x1="129" y1="694" x2="139" y2="694" stroke="#000000" stroke-width="1.25"/>
+<line x1="129" y1="144" x2="129" y2="694" stroke="#000000" stroke-width="1.25"/>
+<rect x="142" y="684" width="307" height="20" fill="#ffffff"/>
+<text x="144" y="698" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(16) 76, 86, 12, 29, 60 [11355, 9 words, c=0.235]</text>
+<line x1="149" y1="714" x2="159" y2="714" stroke="#000000" stroke-width="1.25"/>
+<rect x="162" y="704" width="254" height="20" fill="#ffffff"/>
+<text x="164" y="718" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(31) 86, 29, 60 [5228, 3 words, c=0.399]</text>
+<line x1="169" y1="734" x2="179" y2="734" stroke="#000000" stroke-width="1.25"/>
+<rect x="182" y="724" width="231" height="20" fill="#ffffff"/>
+<text x="184" y="738" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(61) 29, 60 [2649, 2 words, c=0.516]</text>
+<line x1="169" y1="754" x2="179" y2="754" stroke="#000000" stroke-width="1.25"/>
+<line x1="169" y1="724" x2="169" y2="754" stroke="#000000" stroke-width="1.25"/>
+<rect x="182" y="744" width="62" height="20" fill="#ffffff"/>
+<text x="184" y="758" font-family="sans-serif" font-size="12" fill="#000000" xml:space="preserve">86 [2579]</text>
+<line x1="149" y1="774" x2="159" y2="774" stroke="#000000" stroke-width="1.25"/>
+<line x1="149" y1="704" x2="149" y2="774" stroke="#000000" stroke-width="1.25"/>
+<rect x="162" y="764" width="292" height="20" fill="#ffffff"/>
+<text x="164" y="778" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(26) 76, 12, 49, 3, 94 [6127, 6 words, c=0.374]</text>
+<line x1="169" y1="794" x2="179" y2="794" stroke="#000000" stroke-width="1.25"/>
+<rect x="182" y="784" width="292" height="20" fill="#ffffff"/>
+<text x="184" y="798" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(54) 12, 49, 3, 94, 42 [3035, 5 words, c=0.495]</text>
+<line x1="169" y1="814" x2="179" y2="814" stroke="#000000" stroke-width="1.25"/>
+<line x1="169" y1="784" x2="169" y2="814" stroke="#000000" stroke-width="1.25"/>
+<rect x="182" y="804" width="62" height="20" fill="#ffffff"/>
+<text x="184" y="818" font-family="sans-serif" font-size="12" fill="#000000" xml:space="preserve">76 [3092]</text>
+<line x1="109" y1="834" x2="119" y2="834" stroke="#000000" stroke-width="1.25"/>
+<line x1="109" y1="124" x2="109" y2="834" stroke="#000000" stroke-width="1.25"/>
+<rect x="122" y="824" width="315" height="20" fill="#ffffff"/>
+<text x="124" y="838" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(15) 41, 17, 63, 34, 19 [12110, 17 words, c=0.223]</text>
+<line x1="129" y1="854" x2="139" y2="854" stroke="#000000" stroke-width="1.25"/>
+<rect x="142" y="844" width="300" height="20" fill="#ffffff"/>
+<text x="144" y="858" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(24) 41, 17, 63, 19, 54 [7630, 5 words, c=0.310]</text>
+<line x1="149" y1="874" x2="159" y2="874" stroke="#000000" stroke-width="1.25"/>
+<rect x="162" y="864" width="231" height="20" fill="#ffffff"/>
+<text x="164" y="878" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(45) 17, 63 [3706, 2 words, c=0.461]</text>
+<line x1="149" y1="894" x2="159" y2="894" stroke="#000000" stroke-width="1.25"/>
+<line x1="149" y1="864" x2="149" y2="894" stroke="#000000" stroke-width="1.25"/>
+<rect x="162" y="884" width="254" height="20" fill="#ffffff"/>
+<text x="164" y="898" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(41) 41, 19, 54 [3924, 3 words, c=0.460]</text>
+<line x1="129" y1="914" x2="139" y2="914" stroke="#000000" stroke-width="1.25"/>
+<line x1="129" y1="844" x2="129" y2="914" stroke="#000000" stroke-width="1.25"/>
+<rect x="142" y="904" width="307" height="20" fill="#ffffff"/>
+<text x="144" y="918" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(36) 34, 11, 50, 27, 87 [4480, 12 words, c=0.425]</text>
+<line x1="149" y1="934" x2="159" y2="934" stroke="#000000" stroke-width="1.25"/>
+<rect x="162" y="924" width="254" height="20" fill="#ffffff"/>
+<text x="164" y="938" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(74) 34, 87, 36 [2087, 3 words, c=0.539]</text>
+<line x1="149" y1="954" x2="159" y2="954" stroke="#000000" stroke-width="1.25"/>
+<line x1="149" y1="924" x2="149" y2="954" stroke="#000000" stroke-width="1.25"/>
+<rect x="162" y="944" width="307" height="20" fill="#ffffff"/>
+<text x="164" y="958" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(65) 11, 50, 27, 46, 181 [2393, 9 words, c=0.538]</text>
+<line x1="89" y1="974" x2="99" y2="974" stroke="#000000" stroke-width="1.25"/>
+<line x1="89" y1="104" x2="89" y2="974" stroke="#000000" stroke-width="1.25"/>
+<rect x="102" y="964" width="300" height="20" fill="#ffffff"/>
+<text x="104" y="978" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(17) 80, 4, 74, 78, 68 [9579, 11 words, c=0.277]</text>
+<line x1="109" y1="994" x2="119" y2="994" stroke="#000000" stroke-width="1.25"/>
+<rect x="122" y="984" width="254" height="20" fill="#ffffff"/>
+<text x="124" y="998" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(33) 80, 74, 68 [4863, 3 words, c=0.415]</text>
+<line x1="129" y1="1014" x2="139" y2="1014" stroke="#000000" stroke-width="1.25"/>
+<rect x="142" y="1004" width="62" height="20" fill="#ffffff"/>
+<text x="144" y="1018" font-family="sans-serif" font-size="12" fill="#000000" xml:space="preserve">80 [2565]</text>
+<line x1="129" y1="1034" x2="139" y2="1034" stroke="#000000" stroke-width="1.25"/>
+<line x1="129" y1="1004" x2="129" y2="1034" stroke="#000000" stroke-width="1.25"/>
+<rect x="142" y="1024" width="231" height="20" fill="#ffffff"/>
+<text x="144" y="1038" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(70) 74, 68 [2298, 2 words, c=0.520]</text>
+<line x1="109" y1="1054" x2="119" y2="1054" stroke="#000000" stroke-width="1.25"/>
+<line x1="109" y1="984" x2="109" y2="1054" stroke="#000000" stroke-width="1.25"/>
+<rect x="122" y="1044" width="292" height="20" fill="#ffffff"/>
+<text x="124" y="1058" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(34) 4, 78, 91, 88, 75 [4716, 8 words, c=0.423]</text>
+<line x1="129" y1="1074" x2="139" y2="1074" stroke="#000000" stroke-width="1.25"/>
+<rect x="142" y="1064" width="246" height="20" fill="#ffffff"/>
+<text x="144" y="1078" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(64) 4, 91, 88 [2420, 3 words, c=0.537]</text>
+<line x1="129" y1="1094" x2="139" y2="1094" stroke="#000000" stroke-width="1.25"/>
+<line x1="129" y1="1064" x2="129" y2="1094" stroke="#000000" stroke-width="1.25"/>
+<rect x="142" y="1084" width="300" height="20" fill="#ffffff"/>
+<text x="144" y="1098" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(69) 78, 75, 16, 96, 69 [2296, 5 words, c=0.529]</text>
+<line x1="69" y1="1114" x2="79" y2="1114" stroke="#000000" stroke-width="1.25"/>
+<line x1="69" y1="84" x2="69" y2="1114" stroke="#000000" stroke-width="1.25"/>
+<rect x="82" y="1104" width="300" height="20" fill="#ffffff"/>
+<text x="84" y="1118" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(22) 56, 48, 43, 51, 64 [8569, 5 words, c=0.290]</text>
+<line x1="89" y1="1134" x2="99" y2="1134" stroke="#000000" stroke-width="1.25"/>
+<rect x="102" y="1124" width="231" height="20" fill="#ffffff"/>
+<text x="104" y="1138" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(42) 48, 43 [4152, 2 words, c=0.427]</text>
+<line x1="89" y1="1154" x2="99" y2="1154" stroke="#000000" stroke-width="1.25"/>
+<line x1="89" y1="1124" x2="89" y2="1154" stroke="#000000" stroke-width="1.25"/>
+<rect x="102" y="1144" width="254" height="20" fill="#ffffff"/>
+<text x="104" y="1158" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(38) 56, 51, 64 [4417, 3 words, c=0.426]</text>
+<line x1="109" y1="1174" x2="119" y2="1174" stroke="#000000" stroke-width="1.25"/>
+<rect x="122" y="1164" width="231" height="20" fill="#ffffff"/>
+<text x="124" y="1178" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(72) 51, 64 [2136, 2 words, c=0.547]</text>
+<line x1="109" y1="1194" x2="119" y2="1194" stroke="#000000" stroke-width="1.25"/>
+<line x1="109" y1="1164" x2="109" y2="1194" stroke="#000000" stroke-width="1.25"/>
+<rect x="122" y="1184" width="62" height="20" fill="#ffffff"/>
+<text x="124" y="1198" font-family="sans-serif" font-size="12" fill="#000000" xml:space="preserve">56 [2281]</text>
+<line x1="49" y1="1214" x2="59" y2="1214" stroke="#000000" stroke-width="1.25"/>
+<line x1="49" y1="64" x2="49" y2="1214" stroke="#000000" stroke-width="1.25"/>
+<rect x="62" y="1204" width="292" height="20" fill="#ffffff"/>
+<text x="64" y="1218" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(28) 20, 23, 70, 39, 2 [6069, 8 words, c=0.369]</text>
+<line x1="69" y1="1234" x2="79" y2="1234" stroke="#000000" stroke-width="1.25"/>
+<rect x="82" y="1224" width="269" height="20" fill="#ffffff"/>
+<text x="84" y="1238" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(57) 23, 39, 53, 7 [2949, 4 words, c=0.493]</text>
+<line x1="69" y1="1254" x2="79" y2="1254" stroke="#000000" stroke-width="1.25"/>
+<line x1="69" y1="1224" x2="69" y2="1254" stroke="#000000" stroke-width="1.25"/>
+<rect x="82" y="1244" width="269" height="20" fill="#ffffff"/>
+<text x="84" y="1258" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(53) 20, 70, 2, 66 [3120, 4 words, c=0.487]</text>
+<line x1="29" y1="1274" x2="39" y2="1274" stroke="#000000" stroke-width="1.25"/>
+<line x1="29" y1="44" x2="29" y2="1274" stroke="#000000" stroke-width="1.25"/>
+<rect x="42" y="1264" width="300" height="20" fill="#ffffff"/>
+<text x="44" y="1278" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(19) 10, 58, 81, 8, 73 [9747, 11 words, c=0.262]</text>
+<line x1="49" y1="1294" x2="59" y2="1294" stroke="#000000" stroke-width="1.25"/>
+<rect x="62" y="1284" width="292" height="20" fill="#ffffff"/>
+<text x="64" y="1298" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(29) 10, 8, 73, 65, 40 [5563, 5 words, c=0.387]</text>
+<line x1="69" y1="1314" x2="79" y2="1314" stroke="#000000" stroke-width="1.25"/>
+<rect x="82" y="1304" width="62" height="20" fill="#ffffff"/>
+<text x="84" y="1318" font-family="sans-serif" font-size="12" fill="#000000" xml:space="preserve">10 [2799]</text>
+<line x1="69" y1="1334" x2="79" y2="1334" stroke="#000000" stroke-width="1.25"/>
+<line x1="69" y1="1304" x2="69" y2="1334" stroke="#000000" stroke-width="1.25"/>
+<rect x="82" y="1324" width="269" height="20" fill="#ffffff"/>
+<text x="84" y="1338" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(59) 8, 73, 65, 40 [2764, 4 words, c=0.508]</text>
+<line x1="49" y1="1354" x2="59" y2="1354" stroke="#000000" stroke-width="1.25"/>
+<line x1="49" y1="1284" x2="49" y2="1354" stroke="#000000" stroke-width="1.25"/>
+<rect x="62" y="1344" width="292" height="20" fill="#ffffff"/>
+<text x="64" y="1358" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(39) 58, 81, 13, 6, 55 [4184, 6 words, c=0.448]</text>
+<line x1="69" y1="1374" x2="79" y2="1374" stroke="#000000" stroke-width="1.25"/>
+<rect x="82" y="1364" width="231" height="20" fill="#ffffff"/>
+<text x="84" y="1378" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(75) 58, 81 [2034, 2 words, c=0.546]</text>
+<line x1="69" y1="1394" x2="79" y2="1394" stroke="#000000" stroke-width="1.25"/>
+<line x1="69" y1="1364" x2="69" y2="1394" stroke="#000000" stroke-width="1.25"/>
+<rect x="82" y="1384" width="269" height="20" fill="#ffffff"/>
+<text x="84" y="1398" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(71) 13, 6, 55, 77 [2150, 4 words, c=0.553]</text>
+<line x1="9" y1="1414" x2="19" y2="1414" stroke="#000000" stroke-width="1.25"/>
+<line x1="9" y1="24" x2="9" y2="1414" stroke="#000000" stroke-width="1.25"/>
+<rect x="22" y="1404" width="355" height="20" fill="#ffffff"/>
+<text x="24" y="1418" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(2) 195, 292, 304, 395, 239 [31261, 295 words, c=0.281]</text>
+<line x1="29" y1="1434" x2="39" y2="1434" stroke="#000000" stroke-width="1.25"/>
+<rect x="42" y="1424" width="355" height="20" fill="#ffffff"/>
+<text x="44" y="1438" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(3) 195, 292, 239, 144, 272 [20605, 194 words, c=0.364]</text>
+<line x1="49" y1="1454" x2="59" y2="1454" stroke="#000000" stroke-width="1.25"/>
+<rect x="62" y="1444" width="355" height="20" fill="#ffffff"/>
+<text x="64" y="1458" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(40) 292, 239, 272, 262, 280 [10278, 96 words, c=0.176]</text>
+<line x1="49" y1="1474" x2="59" y2="1474" stroke="#000000" stroke-width="1.25"/>
+<line x1="49" y1="1444" x2="49" y2="1474" stroke="#000000" stroke-width="1.25"/>
+<rect x="62" y="1464" width="355" height="20" fill="#ffffff"/>
+<text x="64" y="1478" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(37) 195, 144, 177, 101, 119 [10327, 98 words, c=0.183]</text>
+<line x1="69" y1="1494" x2="79" y2="1494" stroke="#000000" stroke-width="1.25"/>
+<rect x="82" y="1484" width="347" height="20" fill="#ffffff"/>
+<text x="84" y="1498" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(52) 195, 144, 101, 191, 102 [5785, 49 words, c=0.263]</text>
+<line x1="69" y1="1514" x2="79" y2="1514" stroke="#000000" stroke-width="1.25"/>
+<line x1="69" y1="1484" x2="69" y2="1514" stroke="#000000" stroke-width="1.25"/>
+<rect x="82" y="1504" width="347" height="20" fill="#ffffff"/>
+<text x="84" y="1518" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(56) 177, 119, 186, 143, 129 [4542, 49 words, c=0.321]</text>
+<line x1="29" y1="1534" x2="39" y2="1534" stroke="#000000" stroke-width="1.25"/>
+<line x1="29" y1="1424" x2="29" y2="1534" stroke="#000000" stroke-width="1.25"/>
+<rect x="42" y="1524" width="363" height="20" fill="#ffffff"/>
+<text x="44" y="1538" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(35) 304, 395, 343, 383, 311 [10656, 101 words, c=0.185]</text>
+<line x1="49" y1="1554" x2="59" y2="1554" stroke="#000000" stroke-width="1.25"/>
+<rect x="62" y="1544" width="347" height="20" fill="#ffffff"/>
+<text x="64" y="1558" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(50) 343, 383, 311, 377, 373 [5793, 55 words, c=0.270]</text>
+<line x1="49" y1="1574" x2="59" y2="1574" stroke="#000000" stroke-width="1.25"/>
+<line x1="49" y1="1544" x2="49" y2="1574" stroke="#000000" stroke-width="1.25"/>
+<rect x="62" y="1564" width="347" height="20" fill="#ffffff"/>
+<text x="64" y="1578" font-family="sans-serif" font-size="12" font-weight="bold" fill="#000000" xml:space="preserve">(62) 304, 395, 314, 321, 346 [4863, 46 words, c=0.278]</text>
+</svg>
