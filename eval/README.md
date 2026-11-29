@@ -6,7 +6,7 @@ the papers. The module depends on the library module `api`.
 | Paper | Experiments | Package |
 |---|---|---|
 | Topic Grouper (ECIR 2019 and its extended version) | `perplexity`, `twc-series`, `topics`, `performance` | `org.hhn.topicgrouper.eval.ecir2019` |
-| Feature reduction using topic modeling | `classification` | `org.hhn.topicgrouper.eval.featurereduction` |
+| A Study on Topic Modeling for Feature Space Reduction in Text Classification (FQAS 2019) | `classification` | `org.hhn.topicgrouper.eval.featurereduction` |
 | Homonym extension (`doc/topic-grouper.md`, Section 6) | `homonyms` | `org.hhn.topicgrouper.eval.homonyms` |
 
 ## Quick start

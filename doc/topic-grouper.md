@@ -5,9 +5,10 @@ the vocabulary. This document explains the model and the algorithm, presents the
 with its figures, and derives the extension for homonyms (`SenseSplittingTopicGrouper`). Sections 1 to 5 are
 based on the paper and the slides of the ECIR 2019 talk:
 
-* D. Pfeifer, J. L. Leidner: *Topic Grouper: An Agglomerative Clustering Approach to Topic Modeling.* ECIR 2019.
-  [Springer](https://link.springer.com/chapter/10.1007/978-3-030-15712-8_38), extended version
-  [arXiv:1904.06483](http://arxiv.org/abs/1904.06483).
+* D. Pfeifer, J. L. Leidner: *Topic Grouper: An Agglomerative Clustering Approach to Topic Modeling.* In: Advances in
+  Information Retrieval, 41st European Conference on IR Research (ECIR 2019), Part I, Lecture Notes in Computer Science,
+  Springer, 2019, pp. 590–603. [doi:10.1007/978-3-030-15712-8_38](https://doi.org/10.1007/978-3-030-15712-8_38),
+  extended version [arXiv:1904.06483](http://arxiv.org/abs/1904.06483).
 * The conference slides: [`TopicGrouperECIR2019.pdf`](../TopicGrouperECIR2019.pdf).
 
 The companion document [`feature-reduction.md`](feature-reduction.md) covers the paper *Feature reduction using

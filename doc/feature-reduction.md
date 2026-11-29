@@ -1,8 +1,13 @@
 # Feature reduction using topic modeling
 
-This document collects the experiments of the paper *Feature reduction using topic modeling* (D. Pfeifer), which
-uses the topics of Topic Grouper as features for text classification, as they are reproduced by the module
-[`eval`](../eval/README.md) (experiment `classification`, package `org.hhn.topicgrouper.eval.featurereduction`).
+This document collects the experiments of the paper on topics as features for text classification, as they are
+reproduced by the module [`eval`](../eval/README.md) (experiment `classification`, package
+`org.hhn.topicgrouper.eval.featurereduction`):
+
+* D. Pfeifer, J. L. Leidner: *A Study on Topic Modeling for Feature Space Reduction in Text Classification.* In:
+  Flexible Query Answering Systems, 13th International Conference (FQAS 2019), Lecture Notes in Computer Science,
+  Springer, 2019, pp. 403–412. [doi:10.1007/978-3-030-27629-4_37](https://doi.org/10.1007/978-3-030-27629-4_37).
+
 The method is explained in [`topic-grouper.md`](topic-grouper.md); the figures are drawn into `results/figs/`
 and referenced here from `figs/`.
 

@@ -29,8 +29,9 @@ import org.hhn.topicgrouper.tg.TGSolution;
 import org.hhn.topicgrouper.tg.TGSolutionListener;
 
 /**
- * Text classification with topics as features (the paper "Feature reduction
- * using topic modeling"): the accuracy of naive Bayes on the topics of Topic
+ * Text classification with topics as features (Pfeifer, Leidner: "A Study on
+ * Topic Modeling for Feature Space Reduction in Text Classification", FQAS
+ * 2019): the accuracy of naive Bayes on the topics of Topic
  * Grouper (<code>tg-nb</code>; <code>tg-nb-smoothed</code> with an optimized
  * smoothing), of a tf-idf / Rocchio classifier on them (<code>tg-tfidf</code>),
  * of naive Bayes on LDA topics with the fixed prior (<code>lda-nb</code>) and

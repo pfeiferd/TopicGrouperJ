@@ -16,16 +16,23 @@ parameter optimizations.
   papers, the extension for homonyms (words with several senses) and the library's hierarchy files, drawings
   and browser.
 * [doc/feature-reduction.md](doc/feature-reduction.md): topics as features for text classification, the
-  experiments of the paper *Feature reduction using topic modeling*.
+  experiments of the paper *A Study on Topic Modeling for Feature Space Reduction in Text Classification*
+  (FQAS 2019).
 * [eval/README.md](eval/README.md): how to run the experiments that produce the figures.
 
 ## How to cite
 
-* D. Pfeifer, J. L. Leidner: *Topic Grouper: An Agglomerative Clustering Approach to Topic Modeling.*
-  ECIR 2019. [Springer](https://link.springer.com/chapter/10.1007/978-3-030-15712-8_38); extended version on
+* D. Pfeifer, J. L. Leidner: *Topic Grouper: An Agglomerative Clustering Approach to Topic Modeling.* In:
+  Advances in Information Retrieval, 41st European Conference on IR Research (ECIR 2019), Part I, Lecture Notes
+  in Computer Science, Springer, 2019, pp. 590–603.
+  [doi:10.1007/978-3-030-15712-8_38](https://doi.org/10.1007/978-3-030-15712-8_38); extended version on
   arXiv: [arXiv:1904.06483](http://arxiv.org/abs/1904.06483). The conference slides:
   [TopicGrouperECIR2019.pdf](https://github.com/pfeiferd/TopicGrouperJ/blob/master/TopicGrouperECIR2019.pdf).
-* D. Pfeifer: *Feature reduction using topic modeling.* See [doc/feature-reduction.md](doc/feature-reduction.md).
+* D. Pfeifer, J. L. Leidner: *A Study on Topic Modeling for Feature Space Reduction in Text Classification.* In:
+  Flexible Query Answering Systems, 13th International Conference (FQAS 2019), Lecture Notes in Computer
+  Science, Springer, 2019, pp. 403–412.
+  [doi:10.1007/978-3-030-27629-4_37](https://doi.org/10.1007/978-3-030-27629-4_37). The experiments:
+  [doc/feature-reduction.md](doc/feature-reduction.md).
 
 ## Building
 

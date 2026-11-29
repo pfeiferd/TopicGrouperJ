@@ -199,7 +199,7 @@ public final class Settings {
 	}
 
 	/**
-	 * The topic grid of the feature reduction paper: 1 to 9, 10 to 90, 100 to
+	 * The topic grid of the feature reduction paper (FQAS 2019): 1 to 9, 10 to 90, 100 to
 	 * 900, 1000 to max in steps of 1000.
 	 */
 	private static int[] paperTopicGrid(int max) {
