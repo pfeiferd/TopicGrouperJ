@@ -1,5 +1,7 @@
 package org.hhn.topicgrouper.util;
 
+import java.util.concurrent.CountDownLatch;
+import java.util.concurrent.TimeUnit;
 import java.util.concurrent.atomic.AtomicInteger;
 import java.util.concurrent.atomic.AtomicIntegerArray;
 
@@ -41,21 +43,28 @@ public class ParallelRunnerTest extends TestCase {
 	}
 
 	public void testSeveralThreadsTakePart() {
-		ParallelRunner runner = new ParallelRunner(4);
+		final int threads = 4;
+		ParallelRunner runner = new ParallelRunner(threads);
 		try {
 			final java.util.Set<String> names = java.util.Collections
 					.synchronizedSet(new java.util.HashSet<String>());
-			runner.run(100000, 10, new ParallelRunner.RangeTask() {
+			// Every thread blocks on its first chunk until all threads have arrived, so
+			// one fast thread cannot take all chunks before the others start.
+			final CountDownLatch allArrived = new CountDownLatch(threads);
+			runner.run(1000, 1, new ParallelRunner.RangeTask() {
 				public void run(int from, int to) {
-					names.add(Thread.currentThread().getName());
-					double x = 0;
-					for (int i = from; i < to; i++) {
-						x += Math.sqrt(i);
+					if (names.add(Thread.currentThread().getName())) {
+						allArrived.countDown();
+						try {
+							allArrived.await(10, TimeUnit.SECONDS);
+						} catch (InterruptedException e) {
+							Thread.currentThread().interrupt();
+						}
 					}
-					assertTrue(x >= 0);
 				}
 			});
-			assertTrue("threads used: " + names, names.size() > 1);
+			assertEquals("threads used: " + names, threads, names.size());
+			assertEquals(0, allArrived.getCount());
 			assertTrue(names.contains(Thread.currentThread().getName()));
 		} finally {
 			runner.close();
